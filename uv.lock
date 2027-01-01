@@ -533,16 +533,16 @@ wheels = [
 
 [[package]]
 name = "reactor-sdk"
-version = "1.15.0"
+version = "1.17.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/41/87ef59ff118192596b888cce5b0572dcae07315f42e6ed08ca2a319b78b9/reactor_sdk-1.15.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:da76df52a112940a23eff2134263bb6f2c1cd0d23f6eda55f4738a8a49daad80", size = 9503802, upload-time = "2026-11-20T00:19:14.609Z" },
-    { url = "https://files.pythonhosted.org/packages/71/aa/75a3f99ff3073b843aa86d1c102997c8cc24308918f9688178305841a5d1/reactor_sdk-1.15.0-py3-none-macosx_13_0_x86_64.whl", hash = "sha256:e3581970dddc3e3ecc3cde0859e75f490c6231de06f93542a6544de0bc2f24d5", size = 10765510, upload-time = "2026-11-20T00:19:17.022Z" },
-    { url = "https://files.pythonhosted.org/packages/a2/9b/fc4466e905a0586fc3fb3cb31d1fcb6ce40dcac555cbed9b0705aa5c0241/reactor_sdk-1.15.0-py3-none-manylinux_2_34_aarch64.whl", hash = "sha256:752172efd72a5b8ed849b33e5a66483cdee31a40a11a0e505466c88f2460824c", size = 10907880, upload-time = "2026-11-20T00:19:18.987Z" },
-    { url = "https://files.pythonhosted.org/packages/2d/00/6870238e75e8cb4ad363137a15c069ec05f8c3a03ac011165480f2211499/reactor_sdk-1.15.0-py3-none-manylinux_2_34_x86_64.whl", hash = "sha256:933bd761595b63991c0ccdc652ba97473e5c38e198a0a4966307b3fd5cf9e92b", size = 11593508, upload-time = "2026-11-20T00:19:21.422Z" },
-    { url = "https://files.pythonhosted.org/packages/15/3f/a1ad73d7ec704bcd574b2d5199d879d5122b2c8e9a24578f8543ea9fd4a8/reactor_sdk-1.15.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:f063017eeb20eaf12f05e663dc0ec8d36298a02306e7fc552e0a08bf15d930ca", size = 10937275, upload-time = "2026-11-20T00:19:23.663Z" },
-    { url = "https://files.pythonhosted.org/packages/e3/19/4aa714a0ac7d8d8dd2d1f87d5be9f41cc439e0fb1fd5581334a87a0eaa8c/reactor_sdk-1.15.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:89f87dbb4482c92551bdcff5fe146f2a46bc1126e9ee30f11c5e2322a6e67351", size = 11643678, upload-time = "2026-11-20T00:19:25.521Z" },
-    { url = "https://files.pythonhosted.org/packages/5b/8b/aab38a08e2b82100cfe49a8878c8e0413a40929491bbf59764afde8d74de/reactor_sdk-1.15.0-py3-none-win_amd64.whl", hash = "sha256:af4b638d716cef6219559f91af3c3490c478b87a07853a67536f97388d225587", size = 10200640, upload-time = "2026-11-20T00:19:27.8Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/84/e0943695e0a1d497a910fabf87fdcbb5e81296aa86f1e6f46caa4a6ee983/reactor_sdk-1.17.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:e326442cc9da15bc887df73e883a4cc18eb71429f0f9c670c7b832dcb04ce019", size = 10660805, upload-time = "2026-12-17T20:42:27.971Z" },
+    { url = "https://files.pythonhosted.org/packages/83/0e/b12fec325fa97c00fa2ddccd8302351f2dc82474aa15a9f00cc17a59a8a1/reactor_sdk-1.17.0-py3-none-macosx_13_0_x86_64.whl", hash = "sha256:ae5117c895656cf7de6bcb5a074ed283edd35e47e6b4bae258c1c91a27a63e2b", size = 11984563, upload-time = "2026-12-17T20:42:30.331Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/04/46bcfdf3e97d6b42579f073f53597fe3d59318d904250dad4d94d24cdd10/reactor_sdk-1.17.0-py3-none-manylinux_2_34_aarch64.whl", hash = "sha256:0fd36d8f74d4144dd03b76c2e6d2af4b2fdd3ddee6598c475b7ae6a0719f1389", size = 12161403, upload-time = "2026-12-17T20:42:32.309Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/3f/35ee677cd85e387e74791c1b6fa7a8e025ecd0b306283a92e8a4814a797e/reactor_sdk-1.17.0-py3-none-manylinux_2_34_x86_64.whl", hash = "sha256:2e483eec6b528b766ccb497c2ddee7af64cc7a45209031aa69fd5dcccab8bab6", size = 12863724, upload-time = "2026-12-17T20:42:34.249Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/e7/30b65dbc4dee900cff643166e86012cdc3ca64e5fa24e39753c422b45465/reactor_sdk-1.17.0-py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:fc9527b9d5382e7c461da66797688ec91d21cea030f02f7a55f4bebcdee12668", size = 12156657, upload-time = "2026-12-17T20:42:37.089Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/f3/36658b8fc6e34c355891df7df71442e4f56c4d136b64a971ecce85fe4b73/reactor_sdk-1.17.0-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:d51ed19e897762df106383312470f2e0306382b9130aba8035ce250255be87a1", size = 12879008, upload-time = "2026-12-17T20:42:39.105Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/af/a887001580a8a3ce97c5acedc605874e13e069080e5c53e897e81d6c41fa/reactor_sdk-1.17.0-py3-none-win_amd64.whl", hash = "sha256:45d9c745d680499ba9736193d1d314a3fa81798bccf579ff7960e463c59d3726", size = 11376666, upload-time = "2026-12-17T20:42:41.307Z" },
 ]
 
 [[package]]
